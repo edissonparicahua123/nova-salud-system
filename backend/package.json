@@ -1,0 +1,30 @@
+{
+  "name": "nova-salud-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Nova Salud - Inventory and Sales Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "sync-db": "node syncDatabase.js"
+  },
+  "keywords": ["pharmacy", "inventory", "sales", "pos"],
+  "author": "Nova Salud",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "express-validator": "^7.2.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.11.4",
+    "sequelize": "^6.37.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
